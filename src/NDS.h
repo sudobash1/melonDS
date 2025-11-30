@@ -217,6 +217,7 @@ enum
     GBAAddon_SolarSensorBoktai1 = 3,
     GBAAddon_SolarSensorBoktai2 = 4,
     GBAAddon_SolarSensorBoktai3 = 5,
+    GBAAddon_Analog = 9,
 };
 
 class SPU;
